@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "smart-sobsuan": {
+      "type": "http",
+      "url": "https://smartsobsuan.com/mcp",
+      "oauth": {
+        "scopes": "account:read cases:read dossier:read charts:read"
+      }
+    }
+  }
+}

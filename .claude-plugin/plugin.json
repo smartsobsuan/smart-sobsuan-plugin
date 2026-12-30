@@ -1,0 +1,19 @@
+{
+  "name": "smart-sobsuan",
+  "displayName": "Smart Sobsuan",
+  "version": "1.1.0",
+  "description": "เชื่อม Smart Sobsuan เพื่อค้นคดี อ่านสำนวน ดูชาร์ต และเตรียมงานเอกสารภาษาไทยตามสิทธิ์ของเจ้าของบัญชี · Thai police investigators: read your own Smart Sobsuan cases",
+  "author": {
+    "name": "Smart Sobsuan",
+    "url": "https://smartsobsuan.com"
+  },
+  "keywords": [
+    "smart-sobsuan",
+    "mcp",
+    "สอบสวน",
+    "สำนวน",
+    "หลักฐาน"
+  ],
+  "homepage": "https://smartsobsuan.com/plugin/",
+  "privacyPolicyUrl": "https://smartsobsuan.com/plugin/privacy.html"
+}
